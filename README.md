@@ -1,1 +1,1 @@
-Namaste React!!git 
+Tasty Trail - an Online food delivery Website

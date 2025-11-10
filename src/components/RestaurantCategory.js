@@ -1,10 +1,17 @@
 // src/components/RestaurantCategory.js
 
+import { useDispatch } from "react-redux";
+import { addItem } from "../utils/cartSlice";
+
 const RestaurantCategory = ({ data, showItems, setShowIndex }) => {
     // ✅ Safely destructure
     const title = data?.title || "Untitled";
     const itemCards = data?.itemCards || [];
-  
+   const dispatch = useDispatch();
+    const handleAddItem = (item) => {
+    dispatch(addItem(item));
+  };
+
     return (
       <div className="bg-gray-100 shadow-md p-4 m-4 rounded-lg text-left">
         {/* Category Header */}
